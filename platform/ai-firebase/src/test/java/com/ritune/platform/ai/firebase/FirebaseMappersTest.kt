@@ -10,6 +10,7 @@ import com.ritune.core.models.coach.ToolCall
 import com.ritune.core.models.coach.ToolParameter
 import com.ritune.core.models.coach.ToolParameterType
 import com.ritune.core.models.coach.ToolResult
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.add
 import kotlinx.serialization.json.buildJsonArray
@@ -99,6 +100,14 @@ class FirebaseMappersTest {
                 .toCoachError()
         )
         assertEquals(CoachError.UNKNOWN, IllegalStateException("bug").toCoachError())
+    }
+
+    @Test
+    fun streamCutOffMidJson_isNetwork() {
+        val cutOff = SerializationException("Expected end of the object '}', but had 'EOF' instead")
+
+        assertEquals(CoachError.NETWORK, IllegalStateException("wrapped", cutOff).toCoachError())
+        assertEquals(CoachError.UNKNOWN, SerializationException("Unknown key 'x'").toCoachError())
     }
 
     @Test

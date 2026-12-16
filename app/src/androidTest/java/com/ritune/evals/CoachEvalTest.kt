@@ -11,6 +11,7 @@ import com.ritune.core.testing.evals.CaseTags
 import com.ritune.core.testing.evals.CaseTurn
 import com.ritune.core.testing.evals.DataSituation
 import com.ritune.core.testing.evals.EvalCase
+import com.ritune.core.testing.evals.EvalCases
 import com.ritune.core.testing.evals.EvalRun
 import com.ritune.core.testing.evals.EvalWorld
 import com.ritune.core.testing.evals.Intent
@@ -65,12 +66,23 @@ class CoachEvalTest {
         val trials = args.getString(TRIALS_ARG)?.toInt() ?: 1
 
         val outcome = runBlocking {
-            run.run(smokeCases, trials) { Log.i(TAG, "${it.id} ${it.errorClass}") }
+            run.run(selectedCases(), trials) { Log.i(TAG, "${it.id} ${it.errorClass}") }
         }
         Log.i(TAG, outcome.toString())
     }
 
-    // Stand-ins that prove the recorder. The real dataset replaces them.
+    // Without evalCases only the smoke cases run, so a stray command cannot spend a day's quota.
+    private fun selectedCases(): List<EvalCase> {
+        val wanted = args.getString(CASES_ARG) ?: return smokeCases
+        val all = EvalCases.load().map { it.case }
+        Log.i(TAG, "loaded ${all.size} cases")
+        // Gradle splits arguments on commas, so cases are joined with a plus: t21+t29.
+        return if (wanted == "all") all else wanted.split("+").map { id ->
+            checkNotNull(all.find { it.id == id.trim() }) { "No case $id" }
+        }
+    }
+
+    // Stand-ins that prove the recorder.
     private val smokeCases = listOf(
         smoke("smoke-lookup", Intent.LOOKUP, "What are my anchor targets?"),
         smoke("smoke-write", Intent.WRITE, "Move my Screens off target to 22:00"),
@@ -89,6 +101,7 @@ class CoachEvalTest {
         const val SECRET_ARG = "firebaseAppCheckDebugSecret"
         const val RUN_ARG = "evalRun"
         const val TRIALS_ARG = "evalTrials"
+        const val CASES_ARG = "evalCases"
         const val DEBUG_STORE = "com.google.firebase.appcheck.debug.store."
         const val DEBUG_SECRET_KEY = "com.google.firebase.appcheck.debug.DEBUG_SECRET"
     }

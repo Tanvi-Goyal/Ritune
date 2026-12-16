@@ -23,7 +23,9 @@ env "ORG_GRADLE_PROJECT_android.testInstrumentationRunnerArguments.firebaseAppCh
   -Pandroid.testInstrumentationRunnerArguments.evalTrials=1
 ```
 
-Add `-Pandroid.testInstrumentationRunnerArguments.evalRun=<name>` to start a separate set of traces. Run the same command again to resume. It stops with `CHANGED_SINCE_RECORDED` if the prompt, tools, model or a case's world differ from what the run already holds, so start a new run name then. A trial that fails three times for an unknown reason is no longer retried.
+Add `-Pandroid.testInstrumentationRunnerArguments.evalRun=<name>` to start a separate set of traces.
+
+Choose cases with `-Pandroid.testInstrumentationRunnerArguments.evalCases=t21+t29` (ids joined by `+`) or `evalCases=all`. Without it only three smoke cases run, so a stray command cannot spend a day's quota. Use `+` and not a comma, because Gradle splits arguments on commas. Run the same command again to resume. It stops with `CHANGED_SINCE_RECORDED` if the prompt, tools, model or a case's world differ from what the run already holds, so start a new run name then. A trial that fails three times for an unknown reason is no longer retried.
 
 Pull the traces and snapshots with:
 
@@ -31,5 +33,7 @@ Pull the traces and snapshots with:
 mkdir -p docs/evals/runs/smoke
 adb exec-out run-as com.ritune tar -C files/evals/smoke -c . | tar -x -C docs/evals/runs/smoke
 ```
+
+Do not open a traces file in an editor that reformats JSON. The store reads one trace per line and silently skips anything else, so a pretty-printed file looks empty to a resumed run.
 
 Keep `leaveApksInstalledAfterRun`. Without it Gradle uninstalls the app after the run, which deletes the traces and the day's request count.

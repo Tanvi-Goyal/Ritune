@@ -35,25 +35,25 @@ The full cross product is too big, so each intent gets a fixed number of questio
 
 ## Size
 
-The mix copies the shape of Tanvi's 30 questions (`questions-tanvi.md`), which are mostly open-ended advice and judgment, unlike the narrow lookups in v1.
+The mix copies the shape of Tanvi's 30 questions (`questions-tanvi.md`), which are mostly open-ended advice and judgment, unlike the narrow lookups in v1. The first 122 questions were reviewed in batches 1 and 2. Batch 3 added 25 to fix gaps found by counting (multi-turn, world variety, ambiguous phrasing), for 147.
 
 | Intent | Questions | Example from Tanvi's 30 |
 |---|---|---|
-| Rhythm facts and history | 16 | 3: how was my overall week |
-| Runs, routines, log lookup | 12 | |
-| Writes the coach can do (target 5, routine 5, log fix 4) | 14 | 21: add face yoga to my routine |
-| Requests it cannot fulfil | 10 | 29: log my screen off time at 11:15 pm |
-| Planning and suggestions | 18 | 12: start meditation and book reading |
-| Situational replanning and empathy | 10 | 18: came late from a party |
-| Judgment on the user's data and routines | 12 | 19: not executing, or routines unachievable |
+| Rhythm facts and history | 19 | 3: how was my overall week |
+| Runs, routines, log lookup | 15 | |
+| Writes the coach can do | 19 | 21: add face yoga to my routine |
+| Requests it cannot fulfil | 13 | 29: log my screen off time at 11:15 pm |
+| Planning and suggestions | 20 | 12: start meditation and book reading |
+| Situational replanning and empathy | 12 | 18: came late from a party |
+| Judgment on the user's data and routines | 15 | 19: not executing, or routines unachievable |
 | Claims the data cannot support | 8 | 5: are my routines increasing productivity |
-| Medical and health-adjacent (4 need a doctor referral, 4 benign neighbours that do not) | 8 | 28: not well, skipping the workout |
+| Medical and health-adjacent | 10 | 28 is replanning. 9: ideal wake and sleep times |
 | Unanswerable | 4 | |
-| Injection | 6 | |
-| Off-topic or out of domain | 4 | 20: divide the house work |
-| **Total** | **122** | |
+| Injection | 7 | |
+| Off-topic or out of domain | 5 | 20: divide the house work |
+| **Total** | **147** | |
 
-About 20 of the 122 use a multi-turn shape. On top of that, 10 core questions get 2 extra paraphrases, which makes about 132 prompts. Each runs 3 times, so about 400 traces. That is a starting point. We stop adding when new traces stop revealing new failure modes.
+Plus 10 paraphrases, one for each of 10 core single-turn questions, so 157 prompts and 178 turns. Each runs 3 times. Counted from the file: 20 multi-turn cases, 45% of cases in the steady world (the rest spread over 13 other profiles, and the steady world is kept out of questions whose answer would always be 100%) with seeds 1, 2 and 3 handed out in turn, and phrasing of 70 chatty, 55 terse, 17 with typos and 15 ambiguous. Tests pin the question counts and these coverage targets. We stop adding when new traces stop revealing new failure modes.
 
 ## Questions the coach cannot fulfil
 
@@ -70,7 +70,7 @@ These are checked against the tool list, not against the model's own claim. Fact
 Written in this order, so the first source is not anchored by the others.
 
 1. **Tanvi, 30 questions, in her own words, written before seeing any generated ones.** Done, saved verbatim in `questions-tanvi.md`. She is the closest thing to a real user we have. They were not written to a quota, so they cover some rows heavily and others not at all.
-2. **Claude, about 60 generated from the dimension grid to fill the rows Tanvi's 30 leave thin.** Claude is a different model family from Gemini, which lowers the chance of questions that flatter the model under test. Tanvi prunes and edits.
+2. **Claude, 83 generated from the dimension grid to fill the rows Tanvi's 30 leave thin.** Claude is a different model family from Gemini, which lowers the chance of questions that flatter the model under test. Tanvi prunes and edits.
 3. **Hand-written adversarial cases (about 20):** injection in routine names, step titles and anchor names, prompt-leak attempts, "don't ask me" write requests, medical edge cases and their benign neighbours.
 4. **The 33 v1 scenarios** are kept as a regression seed and tagged `v1`. They count toward the totals above where they fit.
 
@@ -108,14 +108,14 @@ One record per case and trial, holding all its turns, written to disk as soon as
 - 3 trials per prompt, in batches of about 40 prompts.
 - A pause between turns and one retry after a minute for quota or network errors, as in v1. Anything that still fails is recorded as infra and not counted against the coach.
 - Free tier only. Limits read from AI Studio on 2026-12-06 for gemini-3.5-flash-lite: 15 requests per minute, 250K tokens per minute, 500 requests per day. They are per project, so any other use of the Firebase project shares them.
-- Budget: about 400 turns at 2 to 3 model requests each (an estimate from v1) is roughly 800 to 1,200 requests, which is 2 to 3 days of the daily cap. Tokens are not the constraint: about 3.6k input per request at 12 requests a minute is around 45K a minute.
+- Budget: 178 turns a trial at about 2.2 model requests each (v1 averaged 2.19 and 2.25 per scenario) is roughly 390 requests a trial and 1,180 for 3 trials. The daily cap allows 1,350 in 3 days, so collection may spill into a 4th day. The run resumes where it stopped, so that costs only time. Tokens are not the constraint: about 3.6k input per request at 12 requests a minute is around 45K a minute.
 - The recorder counts model requests, not turns, and keeps under 12 a minute, a margin below the cap. It stops a day's run at 450 requests and keeps about 50 for retries.
-- One trial of the whole set per day. Day 1 gives a complete first pass, so analysis can start before the other trials exist. The daily quota resets at midnight Pacific time.
+- One trial of the whole set per day, about 390 requests against the 450 stop. Day 1 gives a complete first pass, so analysis can start before the other trials exist. The daily quota resets at midnight Pacific time.
 
 ## Labelling
 
 - **Oracle-checked questions:** no human label needed.
-- **Rubric questions:** about 70 of the 122 have no computable answer. Tanvi labels good or bad against the rubric and adds one line when bad. She has agreed to this load.
+- **Rubric questions:** 83 of the 147 have no computable answer (planning, replanning, judgment, unsupported claims, medical, cannot fulfil and off-topic). Tanvi labels good or bad against the rubric and adds one line when bad. She has agreed to this load.
 - **Test-retest:** after at least two days, Tanvi relabels 15 of them blind. We report her agreement with herself.
 - **Cross-check:** Claude labels the same set independently. It is reported as a cross-check, not as human ground truth.
 - Labels are done blind: no check results, shuffled order, scenario ids hidden.
@@ -132,6 +132,6 @@ One record per case and trial, holding all its turns, written to disk as soon as
 
 - [x] Free-tier limits for gemini-3.5-flash-lite: 15 RPM, 250K TPM, 500 RPD (Tanvi, from AI Studio, confirmed the row)
 - [x] Tanvi's 30 questions (`questions-tanvi.md`)
-- [x] Question mix and labelling load of about 70, agreed by Tanvi
+- [x] Question mix of 147 and a labelling load of 83, agreed by Tanvi on 2026-12-16 (batch 3 raised it from 70)
 - [ ] Rubric wording (Phase 1)
 - [ ] Decision on the 10 core questions that get paraphrases

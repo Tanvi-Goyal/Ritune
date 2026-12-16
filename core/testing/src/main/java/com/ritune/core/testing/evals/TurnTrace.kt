@@ -2,7 +2,7 @@ package com.ritune.core.testing.evals
 
 import kotlinx.serialization.Serializable
 
-const val TRACE_SCHEMA = 2
+const val TRACE_SCHEMA = 3
 
 /** One trial of one case, with everything needed to grade it without calling the model again. */
 @Serializable
@@ -18,6 +18,8 @@ data class CaseTrace(
     val config: TraceConfig,
     val turns: List<TurnTrace>,
     val errorClass: ErrorClass,
+    /** Earlier attempts that hit an infrastructure error, which the stored turns do not show. */
+    val failedAttempts: List<FailedAttempt> = emptyList(),
     val schema: Int = TRACE_SCHEMA,
 ) {
     val id get() = traceId(caseId, trial)
@@ -27,6 +29,10 @@ data class CaseTrace(
         get() = errorClass == ErrorClass.INFRA
                 || errorClass == ErrorClass.SETUP
 }
+
+/** An attempt thrown away and retried. Its requests still count against the quota. */
+@Serializable
+data class FailedAttempt(val error: String, val detail: String?, val requests: Int)
 
 fun traceId(caseId: String, trial: Int) = "$caseId#$trial"
 

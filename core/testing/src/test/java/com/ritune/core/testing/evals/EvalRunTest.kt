@@ -89,6 +89,22 @@ class EvalRunTest {
     }
 
     @Test
+    fun run_networkErrorThenSuccess_keepsAFailedAttemptInTheTrace() = runTest {
+        var calls = 0
+        val flaky = ScriptedGateway {
+            if (calls++ == 0) throw CoachException(CoachError.NETWORK)
+            emit(ModelEvent.Text("Hello."))
+            emit(ModelEvent.Finished(CoachUsage()))
+        }
+
+        evalRun(flaky).run(listOf(case("a")), trials = 1)
+
+        val trace = TraceStore(traces).read().getValue("a#1")
+        assertEquals(ErrorClass.NONE, trace.errorClass)
+        assertEquals(listOf(FailedAttempt("NETWORK", "CoachException: NETWORK", requests = 1)), trace.failedAttempts)
+    }
+
+    @Test
     fun run_threeSetupFailures_stops() = runTest {
         val rejected = ScriptedGateway { error("App Check token $SECRET is invalid") }
 

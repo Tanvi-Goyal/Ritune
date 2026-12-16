@@ -97,8 +97,9 @@ class EvalRun(
 
                 var trace = runOnce(case, trial)
                 if (trace.errorClass == ErrorClass.INFRA) {
+                    val failed = trace.asFailedAttempt()
                     delay(retryWait)
-                    trace = runOnce(case, trial)
+                    trace = runOnce(case, trial).let { it.copy(failedAttempts = listOf(failed)) }
                 }
                 store.snapshot(case.world.toString())
                 store.snapshot(setup)
@@ -201,6 +202,15 @@ class EvalRun(
             config = config,
             turns = turns,
             errorClass = errorClass,
+        )
+    }
+
+    private fun CaseTrace.asFailedAttempt(): FailedAttempt {
+        val last = turns.last()
+        return FailedAttempt(
+            error = last.error.orEmpty(),
+            detail = last.errorDetail,
+            requests = turns.sumOf { it.requests.size },
         )
     }
 

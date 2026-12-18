@@ -81,6 +81,7 @@ object Worlds {
                 id,
                 listOf(catalog.wake, catalog.shutdown).flatMap { logs(it, random, 6, days = 2) },
                 routines = catalog.routines,
+                runs = emptyList(),
             )
 
             Profile.SPARSE -> world(
@@ -129,7 +130,8 @@ object Worlds {
             // A late night, so today's wake is logged at 10:40 and the clock is later to match.
             Profile.LATE_WAKE_TODAY -> {
                 val events = catalog.anchors.flatMap(steady).filterNot { todayAnchor(it, catalog.wake, catalog.daylight) }
-                world(id, events + todayWake(10 * 60 + 40), runs = steadyRuns())
+                // No morning run today: the user is only now up.
+                world(id, events + todayWake(10 * 60 + 40), runs = steadyRuns(morningDays = (1..6).toList()))
                     .copy(now = LocalDateTime(EVAL_NOW.date, LocalTime(12, 30)))
             }
 

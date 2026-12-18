@@ -137,11 +137,22 @@ class EvalRunTest {
     }
 
     @Test
-    fun run_worldChangedSinceRecorded_stopsBeforeAnyRequest() = runTest {
-        evalRun(replying()).run(listOf(case("a")), trials = 1)
-        val edited = case("a").copy(world = EvalWorld("empty", routines = emptyList()))
+    fun run_worldCorrectedSinceRecorded_runsThatCaseAgainAndKeepsTheOldLine() = runTest {
+        evalRun(replying()).run(listOf(case("a"), case("b")), trials = 1)
+        val corrected = case("a").copy(world = EvalWorld("empty", routines = emptyList()))
 
-        val outcome = evalRun(replying()).run(listOf(edited), trials = 2)
+        val outcome = evalRun(replying()).run(listOf(corrected, case("b")), trials = 1)
+
+        assertEquals(EvalOutcome(StopReason.COMPLETE, ran = 1, skipped = 1), outcome)
+        assertEquals(3, TraceStore(traces).history().size)
+        assertEquals(hashOf(corrected.world.toString()), TraceStore(traces).read().getValue("a#1").worldHash)
+    }
+
+    @Test
+    fun run_modelChangedSinceRecorded_stopsBeforeAnyRequest() = runTest {
+        evalRun(replying()).run(listOf(case("a")), trials = 1)
+
+        val outcome = evalRun(replying(), model = "another-model").run(listOf(case("a")), trials = 2)
 
         assertEquals(StopReason.CHANGED_SINCE_RECORDED, outcome.reason)
         assertEquals(1, TraceStore(traces).history().size)
@@ -159,7 +170,7 @@ class EvalRunTest {
         assertEquals(hashOf(case("a").world.toString()), trace.worldHash)
     }
 
-    private fun TestScope.evalRun(gateway: CoachGateway, perDay: Int = 450) = EvalRun(
+    private fun TestScope.evalRun(gateway: CoachGateway, perDay: Int = 450, model: String = "fake") = EvalRun(
         gateway = gateway,
         store = TraceStore(traces, secrets = listOf(SECRET)),
         limiter = RequestLimiter(
@@ -168,7 +179,7 @@ class EvalRunTest {
             timeSource = testScheduler.timeSource,
             today = { LocalDate(2026, 12, 11) },
         ),
-        config = TraceConfig(promptVersion = 3, model = "fake", device = "jvm", build = "test"),
+        config = TraceConfig(promptVersion = 3, model = model, device = "jvm", build = "test"),
         timeSource = testScheduler.timeSource,
         now = { "2026-12-11T00:00:00Z" },
     )

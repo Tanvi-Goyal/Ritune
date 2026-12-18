@@ -60,17 +60,19 @@ class EvalRun(
         var setupFailures = 0
         fun stop(reason: StopReason) = EvalOutcome(reason, ran, skipped, abandoned)
 
-        // Traces from a different prompt, model or world must not be mixed into one run.
-        val worldHashes = cases.associate { it.id to hashOf(it.world.toString()) }
+        // Traces from a different prompt, tools or model must not be mixed into one run.
+        val known = cases.map { it.id }.toSet()
         val changed = history.any {
-            val worldHash = worldHashes[it.caseId] ?: return@any false
-            it.worldHash != worldHash || it.setupHash != hashOf(setup) ||
-                it.config.model != config.model
+            it.caseId in known && (it.setupHash != hashOf(setup) || it.config.model != config.model)
         }
         if (changed) return stop(StopReason.CHANGED_SINCE_RECORDED)
 
+        // A case whose world was corrected since it was recorded is run again. The old line stays
+        // in the file, and the newest line for an id is the one that counts.
+        val worldHashes = cases.associate { it.id to hashOf(it.world.toString()) }
         val done = history.associateBy { it.id }.values
             .filterNot { it.needsRerun }
+            .filter { it.worldHash == worldHashes[it.caseId] }
             .mapTo(mutableSetOf()) { it.id }
         // Quota, network and setup failures clear up by themselves. An unknown one may be a bug.
         val givenUp = history.filter { it.failedForUnknownReason }

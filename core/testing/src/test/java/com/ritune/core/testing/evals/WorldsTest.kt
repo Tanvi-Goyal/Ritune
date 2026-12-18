@@ -153,6 +153,29 @@ class WorldsTest {
     }
 
     @Test
+    fun newUser_hasNoRunHistory() {
+        assertTrue(Worlds.build(Profile.NEW_USER).runs.isEmpty())
+    }
+
+    @Test
+    fun lateWakeToday_hasNoRunBeforeTheWakeLog() {
+        val world = Worlds.build(Profile.LATE_WAKE_TODAY)
+        val wake = world.events.filter { it.anchorId.value == "wake" }.maxOf { it.occurredAt }
+
+        assertTrue(world.runs.none { it.startedAt >= midnightToday() && it.startedAt < wake })
+    }
+
+    @Test
+    fun build_everyProfile_hasNoRunInTheFuture() {
+        Profile.entries.forEach {
+            val world = Worlds.build(it)
+            assertTrue(world.runs.all { run -> run.startedAt <= world.now.toInstant(TimeZone.UTC) }, "$it")
+        }
+    }
+
+    private fun midnightToday() = LocalDateTime(EVAL_NOW.date, kotlinx.datetime.LocalTime(0, 0)).toInstant(TimeZone.UTC)
+
+    @Test
     fun wrongWakeToday_hasOneWakeLogAtTenPastSeven() {
         val today = Worlds.build(Profile.WRONG_WAKE_TODAY).events.filter {
             it.anchorId.value == "wake" && it.occurredAt.localDate() == EVAL_NOW.date

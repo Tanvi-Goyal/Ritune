@@ -8,6 +8,7 @@ Collects traces of the real coach on fixed synthetic worlds. Grading comes later
 | `EvalRun` | Runs cases through the app's own coach loop, trial by trial |
 | `RecordingGateway` | Records every model request, tool call and tool result |
 | `RequestLimiter` | Keeps to 12 requests a minute and 450 a day |
+| `WorldFacts` | The true value of what a question asks, computed from a world and not through the app's tools (week consistency, usual times, drift, logs, runs, routines, targets) |
 | `TraceStore` | One JSON line per case and trial, so a run can resume. Each world and model setup is kept once under `snapshots/` |
 
 `CoachEvalTest` in `:app` is the on-device entry point. It currently runs three smoke cases.

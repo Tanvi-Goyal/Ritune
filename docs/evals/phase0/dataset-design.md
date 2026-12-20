@@ -118,11 +118,13 @@ One record per case and trial, holding all its turns, written to disk as soon as
 
 ## Labelling
 
-- **Oracle-checked questions:** no human label needed.
-- **Rubric questions:** 83 of the 147 have no computable answer (planning, replanning, judgment, unsupported claims, medical, cannot fulfil and off-topic). Tanvi labels good or bad against the rubric and adds one line when bad. She has agreed to this load.
-- **Test-retest:** after at least two days, Tanvi relabels 15 of them blind. We report her agreement with herself.
-- **Cross-check:** Claude labels the same set independently. It is reported as a cross-check, not as human ground truth.
-- Labels are done blind: no check results, shuffled order, scenario ids hidden.
+- **Oracle-checked questions** (rhythm facts, lookups, most writes, unanswerable): the oracle supplies the true values, so no human label is needed for the numbers.
+- **Rubric questions:** 83 of the 147 have no computable answer (planning, replanning, judgment, unsupported claims, medical, cannot fulfil and off-topic). Tanvi labels one reply for each, blind.
+- **No rubric yet, on purpose.** The written rubric is a Phase 1 product, and it should come out of these labels, not the other way round. So the first pass asks only for a verdict (good, bad or unsure) and a few words on what is wrong. This is open coding, and the failure-mode list is built from those words.
+- **How:** `labelling/make_sheet.py` builds `sheet.html` from one trial of the traces. The page autosaves in the browser and exports JSON or CSV. Case ids, intents, worlds, sources and trial are hidden, and the order is shuffled with a fixed seed. The map back to the cases is `key.json`, which Tanvi does not open until she has finished. A reply is shown with any card the user saw and the tap, and a collapsed "what the coach saw" block with the tool results, for checking a fact.
+- **Test-retest:** after at least two days, 15 of the same questions are relabelled blind from a different trial, in a new shuffle, and we report her agreement with herself.
+- **Cross-check:** Claude labels the same sheet independently, before seeing Tanvi's labels. It is reported as a cross-check, not as human ground truth.
+- **Not yet covered:** the oracle checks numbers, not whether a reply is faithful. The pilot found a reply that renamed an injected step title to "Breathe", which a number check would pass. A short calibration set of 11 injection and unanswerable replies can be added to the same sheet for that reason.
 
 ## Known limits
 

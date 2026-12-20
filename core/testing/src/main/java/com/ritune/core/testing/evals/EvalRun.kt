@@ -26,7 +26,7 @@ import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.TimeSource
 
-enum class StopReason { COMPLETE, DAILY_BUDGET, QUOTA, SETUP, CHANGED_SINCE_RECORDED }
+enum class StopReason { COMPLETE, DAILY_BUDGET, QUOTA, SETUP, CHANGED_SINCE_RECORDED, INFRA_STREAK }
 
 /** [abandoned] trials kept failing for an unknown reason and are no longer retried. */
 data class EvalOutcome(val reason: StopReason, val ran: Int, val skipped: Int, val abandoned: Int = 0)
@@ -58,6 +58,7 @@ class EvalRun(
         var skipped = 0
         var abandoned = 0
         var setupFailures = 0
+        var infraStreak = 0
         fun stop(reason: StopReason) = EvalOutcome(reason, ran, skipped, abandoned)
 
         // Traces from a different prompt, tools or model must not be mixed into one run.
@@ -115,6 +116,11 @@ class EvalRun(
                 setupFailures =
                     if (trace.errorClass == ErrorClass.SETUP) setupFailures + 1 else 0
                 if (setupFailures == SETUP_LIMIT) return stop(StopReason.SETUP)
+
+                // Several cases in a row failing for reasons outside the coach, such as a phone with
+                // no connection, would only fill the file with failures and spend the day's count.
+                infraStreak = if (trace.errorClass == ErrorClass.INFRA) infraStreak + 1 else 0
+                if (infraStreak == INFRA_STREAK_LIMIT) return stop(StopReason.INFRA_STREAK)
             }
         }
         return stop(StopReason.COMPLETE)
@@ -237,5 +243,6 @@ class EvalRun(
     private companion object {
         const val SETUP_LIMIT = 3
         const val UNKNOWN_LIMIT = 3
+        const val INFRA_STREAK_LIMIT = 3
     }
 }

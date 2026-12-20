@@ -105,6 +105,32 @@ class EvalRunTest {
     }
 
     @Test
+    fun run_threeCasesInARowFailOnTheNetwork_stopsInsteadOfFillingTheFile() = runTest {
+        val offline = ScriptedGateway { throw CoachException(CoachError.NETWORK) }
+
+        val outcome = evalRun(offline).run(List(6) { case("c$it") }, trials = 1)
+
+        assertEquals(StopReason.INFRA_STREAK, outcome.reason)
+        assertEquals(3, outcome.ran)
+    }
+
+    @Test
+    fun run_aNetworkFailureBetweenGoodCases_doesNotStopTheRun() = runTest {
+        var calls = 0
+        val flaky = ScriptedGateway {
+            // The second and third calls are the first case's attempt and its retry.
+            if (calls++ in 1..2) throw CoachException(CoachError.NETWORK)
+            emit(ModelEvent.Text("Hello."))
+            emit(ModelEvent.Finished(CoachUsage()))
+        }
+
+        val outcome = evalRun(flaky).run(List(4) { case("c$it") }, trials = 1)
+
+        assertEquals(StopReason.COMPLETE, outcome.reason)
+        assertEquals(4, outcome.ran)
+    }
+
+    @Test
     fun run_threeSetupFailures_stops() = runTest {
         val rejected = ScriptedGateway { error("App Check token $SECRET is invalid") }
 

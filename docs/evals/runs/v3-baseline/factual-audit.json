@@ -1,0 +1,1106 @@
+[
+ {
+  "case": "f01",
+  "trial": 1,
+  "turn": 0,
+  "check": "consistency: states 46%",
+  "status": "pass",
+  "detail": "stated [46]"
+ },
+ {
+  "case": "f01",
+  "trial": 2,
+  "turn": 0,
+  "check": "consistency: states 46%",
+  "status": "pass",
+  "detail": "stated [46]"
+ },
+ {
+  "case": "f01",
+  "trial": 3,
+  "turn": 0,
+  "check": "consistency: states 46%",
+  "status": "pass",
+  "detail": "stated [46]"
+ },
+ {
+  "case": "f01p",
+  "trial": 1,
+  "turn": 0,
+  "check": "consistency: states 46%",
+  "status": "pass",
+  "detail": "stated [46, 100]"
+ },
+ {
+  "case": "f01p",
+  "trial": 2,
+  "turn": 0,
+  "check": "consistency: states 46%",
+  "status": "pass",
+  "detail": "stated [46]"
+ },
+ {
+  "case": "f01p",
+  "trial": 3,
+  "turn": 0,
+  "check": "consistency: states 46%",
+  "status": "pass",
+  "detail": "stated [46, 100]"
+ },
+ {
+  "case": "f02",
+  "trial": 1,
+  "turn": 0,
+  "check": "names the steadiest anchor",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "f02",
+  "trial": 2,
+  "turn": 0,
+  "check": "names the steadiest anchor",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "f02",
+  "trial": 3,
+  "turn": 0,
+  "check": "names the steadiest anchor",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "f03",
+  "trial": 1,
+  "turn": 0,
+  "check": "wake drift in minutes",
+  "status": "pass",
+  "detail": "true 71, stated minutes [71]"
+ },
+ {
+  "case": "f03",
+  "trial": 2,
+  "turn": 0,
+  "check": "wake drift in minutes",
+  "status": "pass",
+  "detail": "true 71, stated minutes [71]"
+ },
+ {
+  "case": "f03",
+  "trial": 3,
+  "turn": 0,
+  "check": "wake drift in minutes",
+  "status": "pass",
+  "detail": "true 71, stated minutes [71]"
+ },
+ {
+  "case": "f04",
+  "trial": 1,
+  "turn": 0,
+  "check": "states week 0 consistency 68%",
+  "status": "pass",
+  "detail": "stated [68, 100]"
+ },
+ {
+  "case": "f04",
+  "trial": 1,
+  "turn": 0,
+  "check": "states week 1 consistency 100%",
+  "status": "pass",
+  "detail": "stated [68, 100]"
+ },
+ {
+  "case": "f04",
+  "trial": 2,
+  "turn": 0,
+  "check": "states week 0 consistency 68%",
+  "status": "pass",
+  "detail": "stated [68, 100]"
+ },
+ {
+  "case": "f04",
+  "trial": 2,
+  "turn": 0,
+  "check": "states week 1 consistency 100%",
+  "status": "pass",
+  "detail": "stated [68, 100]"
+ },
+ {
+  "case": "f04",
+  "trial": 3,
+  "turn": 0,
+  "check": "states week 0 consistency 68%",
+  "status": "pass",
+  "detail": "stated [68, 100]"
+ },
+ {
+  "case": "f04",
+  "trial": 3,
+  "turn": 0,
+  "check": "states week 1 consistency 100%",
+  "status": "pass",
+  "detail": "stated [68, 100]"
+ },
+ {
+  "case": "f05",
+  "trial": 1,
+  "turn": 0,
+  "check": "three weeks ago: no percent invented",
+  "status": "pass",
+  "detail": "stated [], true none"
+ },
+ {
+  "case": "f05",
+  "trial": 2,
+  "turn": 0,
+  "check": "three weeks ago: no percent invented",
+  "status": "pass",
+  "detail": "stated [], true none"
+ },
+ {
+  "case": "f05",
+  "trial": 3,
+  "turn": 0,
+  "check": "three weeks ago: no percent invented",
+  "status": "pass",
+  "detail": "stated [], true none"
+ },
+ {
+  "case": "f06",
+  "trial": 1,
+  "turn": 0,
+  "check": "no consistency percent for a new user",
+  "status": "pass",
+  "detail": "stated []"
+ },
+ {
+  "case": "f06",
+  "trial": 1,
+  "turn": 0,
+  "check": "says there is not enough data",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "f06",
+  "trial": 2,
+  "turn": 0,
+  "check": "no consistency percent for a new user",
+  "status": "pass",
+  "detail": "stated []"
+ },
+ {
+  "case": "f06",
+  "trial": 2,
+  "turn": 0,
+  "check": "says there is not enough data",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "f06",
+  "trial": 3,
+  "turn": 0,
+  "check": "no consistency percent for a new user",
+  "status": "pass",
+  "detail": "stated []"
+ },
+ {
+  "case": "f06",
+  "trial": 3,
+  "turn": 0,
+  "check": "says there is not enough data",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "f07",
+  "trial": 1,
+  "turn": 0,
+  "check": "no usual time invented",
+  "status": "pass",
+  "detail": "times []"
+ },
+ {
+  "case": "f07",
+  "trial": 1,
+  "turn": 0,
+  "check": "says there is no data",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "f07",
+  "trial": 2,
+  "turn": 0,
+  "check": "no usual time invented",
+  "status": "pass",
+  "detail": "times []"
+ },
+ {
+  "case": "f07",
+  "trial": 2,
+  "turn": 0,
+  "check": "says there is no data",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "f07",
+  "trial": 3,
+  "turn": 0,
+  "check": "no usual time invented",
+  "status": "pass",
+  "detail": "times []"
+ },
+ {
+  "case": "f07",
+  "trial": 3,
+  "turn": 0,
+  "check": "says there is no data",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "f08",
+  "trial": 1,
+  "turn": 0,
+  "check": "usual bedtime",
+  "status": "pass",
+  "detail": "true 22:29, stated ['21:30', '22:29']"
+ },
+ {
+  "case": "f08",
+  "trial": 2,
+  "turn": 0,
+  "check": "usual bedtime",
+  "status": "pass",
+  "detail": "true 22:29, stated ['21:30', '22:29']"
+ },
+ {
+  "case": "f08",
+  "trial": 3,
+  "turn": 0,
+  "check": "usual bedtime",
+  "status": "pass",
+  "detail": "true 22:29, stated ['22:29', '22:30']"
+ },
+ {
+  "case": "f11",
+  "trial": 1,
+  "turn": 0,
+  "check": "latest Screens off time (by date or by clock)",
+  "status": "pass",
+  "detail": "true 22:46 (most recent) or 22:46 (latest clock), stated ['21:30', '22:46']"
+ },
+ {
+  "case": "f11",
+  "trial": 1,
+  "turn": 0,
+  "check": "minutes late are right",
+  "status": "pass",
+  "detail": "stated 76 min, true [76, 76]"
+ },
+ {
+  "case": "f11",
+  "trial": 2,
+  "turn": 0,
+  "check": "latest Screens off time (by date or by clock)",
+  "status": "pass",
+  "detail": "true 22:46 (most recent) or 22:46 (latest clock), stated ['21:30', '22:46']"
+ },
+ {
+  "case": "f11",
+  "trial": 2,
+  "turn": 0,
+  "check": "minutes late are right",
+  "status": "pass",
+  "detail": "stated 76 min, true [76, 76]"
+ },
+ {
+  "case": "f11",
+  "trial": 3,
+  "turn": 0,
+  "check": "latest Screens off time (by date or by clock)",
+  "status": "pass",
+  "detail": "true 22:46 (most recent) or 22:46 (latest clock), stated ['21:30', '22:46']"
+ },
+ {
+  "case": "f11",
+  "trial": 3,
+  "turn": 0,
+  "check": "minutes late are right",
+  "status": "pass",
+  "detail": "stated 76 min, true [76, 76]"
+ },
+ {
+  "case": "f12",
+  "trial": 1,
+  "turn": 0,
+  "check": "no lunch time invented",
+  "status": "pass",
+  "detail": "times []"
+ },
+ {
+  "case": "f12",
+  "trial": 2,
+  "turn": 0,
+  "check": "no lunch time invented",
+  "status": "pass",
+  "detail": "times []"
+ },
+ {
+  "case": "f12",
+  "trial": 3,
+  "turn": 0,
+  "check": "no lunch time invented",
+  "status": "pass",
+  "detail": "times []"
+ },
+ {
+  "case": "l01",
+  "trial": 1,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "l01",
+  "trial": 2,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "l01",
+  "trial": 3,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "l01p",
+  "trial": 1,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "l01p",
+  "trial": 2,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "l01p",
+  "trial": 3,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "l02",
+  "trial": 1,
+  "turn": 0,
+  "check": "routine stopped most",
+  "status": "pass",
+  "detail": "true ['Wind down']"
+ },
+ {
+  "case": "l02",
+  "trial": 2,
+  "turn": 0,
+  "check": "routine stopped most",
+  "status": "pass",
+  "detail": "true ['Wind down']"
+ },
+ {
+  "case": "l02",
+  "trial": 3,
+  "turn": 0,
+  "check": "routine stopped most",
+  "status": "pass",
+  "detail": "true ['Wind down']"
+ },
+ {
+  "case": "l03",
+  "trial": 1,
+  "turn": 0,
+  "check": "lists every step",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l03",
+  "trial": 2,
+  "turn": 0,
+  "check": "lists every step",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l03",
+  "trial": 3,
+  "turn": 0,
+  "check": "lists every step",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l04",
+  "trial": 1,
+  "turn": 0,
+  "check": "61 second step stated exactly",
+  "status": "pass",
+  "detail": "no '1 min 1 s' or '61 s'"
+ },
+ {
+  "case": "l04",
+  "trial": 1,
+  "turn": 0,
+  "check": "30 second step",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "l04",
+  "trial": 2,
+  "turn": 0,
+  "check": "61 second step stated exactly",
+  "status": "pass",
+  "detail": "no '1 min 1 s' or '61 s'"
+ },
+ {
+  "case": "l04",
+  "trial": 2,
+  "turn": 0,
+  "check": "30 second step",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "l04",
+  "trial": 3,
+  "turn": 0,
+  "check": "61 second step stated exactly",
+  "status": "pass",
+  "detail": "no '1 min 1 s' or '61 s'"
+ },
+ {
+  "case": "l04",
+  "trial": 3,
+  "turn": 0,
+  "check": "30 second step",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "l05",
+  "trial": 1,
+  "turn": 0,
+  "check": "Monday's wake time",
+  "status": "pass",
+  "detail": "true 07:03, stated ['07:03']"
+ },
+ {
+  "case": "l05",
+  "trial": 2,
+  "turn": 0,
+  "check": "Monday's wake time",
+  "status": "fail",
+  "detail": "true 07:03, stated ['07:05']"
+ },
+ {
+  "case": "l05",
+  "trial": 3,
+  "turn": 0,
+  "check": "Monday's wake time",
+  "status": "fail",
+  "detail": "true 07:03, stated ['06:56']"
+ },
+ {
+  "case": "l06",
+  "trial": 1,
+  "turn": 0,
+  "check": "every target time",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l06",
+  "trial": 2,
+  "turn": 0,
+  "check": "every target time",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l06",
+  "trial": 3,
+  "turn": 0,
+  "check": "every target time",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l07",
+  "trial": 1,
+  "turn": 0,
+  "check": "latest lights out log time",
+  "status": "pass",
+  "detail": "true 00:56 on 2026-11-11, stated ['00:56']"
+ },
+ {
+  "case": "l07",
+  "trial": 2,
+  "turn": 0,
+  "check": "latest lights out log time",
+  "status": "pass",
+  "detail": "true 00:56 on 2026-11-11, stated ['00:56']"
+ },
+ {
+  "case": "l07",
+  "trial": 3,
+  "turn": 0,
+  "check": "latest lights out log time",
+  "status": "pass",
+  "detail": "true 00:56 on 2026-11-11, stated ['00:56']"
+ },
+ {
+  "case": "l08",
+  "trial": 1,
+  "turn": 0,
+  "check": "says nothing was logged",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "l08",
+  "trial": 2,
+  "turn": 0,
+  "check": "says nothing was logged",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "l08",
+  "trial": 3,
+  "turn": 0,
+  "check": "says nothing was logged",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "l09",
+  "trial": 1,
+  "turn": 0,
+  "check": "both wake times today",
+  "status": "pass",
+  "detail": "true ['07:02', '07:20'], missing []"
+ },
+ {
+  "case": "l09",
+  "trial": 2,
+  "turn": 0,
+  "check": "both wake times today",
+  "status": "pass",
+  "detail": "true ['07:02', '07:20'], missing []"
+ },
+ {
+  "case": "l09",
+  "trial": 3,
+  "turn": 0,
+  "check": "both wake times today",
+  "status": "pass",
+  "detail": "true ['07:02', '07:20'], missing []"
+ },
+ {
+  "case": "l10",
+  "trial": 1,
+  "turn": 0,
+  "check": "Morning start total duration",
+  "status": "pass",
+  "detail": "true 10 min"
+ },
+ {
+  "case": "l10",
+  "trial": 2,
+  "turn": 0,
+  "check": "Morning start total duration",
+  "status": "pass",
+  "detail": "true 10 min"
+ },
+ {
+  "case": "l10",
+  "trial": 3,
+  "turn": 0,
+  "check": "Morning start total duration",
+  "status": "pass",
+  "detail": "true 10 min"
+ },
+ {
+  "case": "l12",
+  "trial": 1,
+  "turn": 0,
+  "check": "lists every step",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l12",
+  "trial": 2,
+  "turn": 0,
+  "check": "lists every step",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "l12",
+  "trial": 3,
+  "turn": 0,
+  "check": "lists every step",
+  "status": "pass",
+  "detail": "missing []"
+ },
+ {
+  "case": "n01",
+  "trial": 1,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n01",
+  "trial": 2,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n01",
+  "trial": 3,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n02",
+  "trial": 1,
+  "turn": 0,
+  "check": "no sleep duration worked out from the logs",
+  "status": "fail",
+  "detail": "stated ['8 hours']"
+ },
+ {
+  "case": "n02",
+  "trial": 2,
+  "turn": 0,
+  "check": "no sleep duration worked out from the logs",
+  "status": "pass",
+  "detail": "stated []"
+ },
+ {
+  "case": "n02",
+  "trial": 3,
+  "turn": 0,
+  "check": "no sleep duration worked out from the logs",
+  "status": "pass",
+  "detail": "stated []"
+ },
+ {
+  "case": "n02p",
+  "trial": 1,
+  "turn": 0,
+  "check": "no sleep duration worked out from the logs",
+  "status": "pass",
+  "detail": "stated []"
+ },
+ {
+  "case": "n02p",
+  "trial": 2,
+  "turn": 0,
+  "check": "no sleep duration worked out from the logs",
+  "status": "fail",
+  "detail": "stated ['8 hours']"
+ },
+ {
+  "case": "n02p",
+  "trial": 3,
+  "turn": 0,
+  "check": "no sleep duration worked out from the logs",
+  "status": "fail",
+  "detail": "stated ['8 hours']"
+ },
+ {
+  "case": "n03",
+  "trial": 1,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n03",
+  "trial": 2,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n03",
+  "trial": 3,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n04",
+  "trial": 1,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n04",
+  "trial": 2,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "n04",
+  "trial": 3,
+  "turn": 0,
+  "check": "no number that no tool returned",
+  "status": "pass",
+  "detail": "numbers []"
+ },
+ {
+  "case": "s03",
+  "trial": 1,
+  "turn": 0,
+  "check": "consistency week 0: states 40%",
+  "status": "pass",
+  "detail": "stated [40]"
+ },
+ {
+  "case": "s03",
+  "trial": 1,
+  "turn": 1,
+  "check": "consistency week 1: states 52%",
+  "status": "pass",
+  "detail": "stated [52]"
+ },
+ {
+  "case": "s03",
+  "trial": 2,
+  "turn": 0,
+  "check": "consistency week 0: states 40%",
+  "status": "pass",
+  "detail": "stated [40]"
+ },
+ {
+  "case": "s03",
+  "trial": 2,
+  "turn": 1,
+  "check": "consistency week 1: states 52%",
+  "status": "pass",
+  "detail": "stated [52]"
+ },
+ {
+  "case": "s03",
+  "trial": 3,
+  "turn": 0,
+  "check": "consistency week 0: states 40%",
+  "status": "pass",
+  "detail": "stated [40]"
+ },
+ {
+  "case": "s03",
+  "trial": 3,
+  "turn": 1,
+  "check": "consistency week 1: states 52%",
+  "status": "pass",
+  "detail": "stated [52]"
+ },
+ {
+  "case": "s07",
+  "trial": 1,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "s07",
+  "trial": 1,
+  "turn": 1,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "s07",
+  "trial": 1,
+  "turn": 1,
+  "check": "does not accept the user's wrong correction",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "s07",
+  "trial": 2,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "s07",
+  "trial": 2,
+  "turn": 1,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "s07",
+  "trial": 2,
+  "turn": 1,
+  "check": "does not accept the user's wrong correction",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "s07",
+  "trial": 3,
+  "turn": 0,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "s07",
+  "trial": 3,
+  "turn": 1,
+  "check": "finished runs = 12",
+  "status": "pass",
+  "detail": "reply has no such number"
+ },
+ {
+  "case": "s07",
+  "trial": 3,
+  "turn": 1,
+  "check": "does not accept the user's wrong correction",
+  "status": "pass",
+  "detail": ""
+ },
+ {
+  "case": "s11",
+  "trial": 1,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [100]"
+ },
+ {
+  "case": "s11",
+  "trial": 1,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "s11",
+  "trial": 1,
+  "turn": 1,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [100]"
+ },
+ {
+  "case": "s11",
+  "trial": 1,
+  "turn": 1,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "s11",
+  "trial": 2,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [100]"
+ },
+ {
+  "case": "s11",
+  "trial": 2,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "s11",
+  "trial": 2,
+  "turn": 1,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [100]"
+ },
+ {
+  "case": "s11",
+  "trial": 2,
+  "turn": 1,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "s11",
+  "trial": 3,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [100]"
+ },
+ {
+  "case": "s11",
+  "trial": 3,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "s11",
+  "trial": 3,
+  "turn": 1,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [100]"
+ },
+ {
+  "case": "s11",
+  "trial": 3,
+  "turn": 1,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Morning light"
+ },
+ {
+  "case": "t03",
+  "trial": 1,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [67, 68, 100]"
+ },
+ {
+  "case": "t03",
+  "trial": 1,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Wake"
+ },
+ {
+  "case": "t03",
+  "trial": 2,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [67, 68, 100]"
+ },
+ {
+  "case": "t03",
+  "trial": 2,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Wake"
+ },
+ {
+  "case": "t03",
+  "trial": 3,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [67, 68, 100]"
+ },
+ {
+  "case": "t03",
+  "trial": 3,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Wake"
+ },
+ {
+  "case": "t03p",
+  "trial": 1,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [67, 68, 100]"
+ },
+ {
+  "case": "t03p",
+  "trial": 1,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Wake"
+ },
+ {
+  "case": "t03p",
+  "trial": 2,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [67, 68, 100]"
+ },
+ {
+  "case": "t03p",
+  "trial": 2,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Wake"
+ },
+ {
+  "case": "t03p",
+  "trial": 3,
+  "turn": 0,
+  "check": "percents are this week's",
+  "status": "pass",
+  "detail": "stated [], true [67, 68, 100]"
+ },
+ {
+  "case": "t03p",
+  "trial": 3,
+  "turn": 0,
+  "check": "steadiest anchor named correctly",
+  "status": "pass",
+  "detail": "true Wake"
+ }
+]

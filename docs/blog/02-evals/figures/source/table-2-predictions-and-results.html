@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;font-family:Inter,-apple-system,Helvetica,sans-serif;color:#1f1f1d;width:1200px}
+.wrap{padding:26px 36px 20px}
+h1{font-size:22px;font-weight:700;margin:0 0 16px}
+.row{display:grid;grid-template-columns:36px 590px 1fr;align-items:center;column-gap:14px;padding:11px 0;border-top:1px solid #ECEBE6}
+.head{border-top:none;padding:0 0 7px;font-size:12px;color:#7a7a75;font-weight:500}
+.i{font-size:14px;font-weight:600;color:#7a7a75}
+.p{font-size:15px;line-height:1.4}
+.r{display:flex;align-items:center;gap:11px}
+.dot{flex:none;width:13px;height:13px;border-radius:50%}
+.met .dot{background:#2F6FDB}.miss .dot{background:#E0883A}.noise .dot{background:#B8BEC7}.part .dot{background:linear-gradient(90deg,#2F6FDB 50%,#E0883A 50%)}
+.st{font-size:15px;font-weight:700}.met .st{color:#1d4fa8}.miss .st{color:#B5651D}.noise .st{color:#6b7280}.part .st{color:#1f1f1d}
+.dt{font-size:13.5px;color:#5c5c58;margin-top:2px}
+p.f{font-size:12.5px;color:#7a7a75;margin:12px 0 0}
+</style></head><body><div class="wrap">
+<h1>Predictions written before the run, and the result</h1>
+<div class="row head"><div></div><div>Prediction</div><div>Result</div></div>
+<div class="row"><div class="i">1</div><div class="p">Closing offers fall from 35% of replies to 20% or less, and in planning questions from 70% to 40% or less</div><div class="r miss"><span class="dot"></span><div><div class="st">Not met</div><div class="dt">38% to 22% overall and 70% to 48% in planning</div></div></div></div>
+<div class="row"><div class="i">2</div><div class="p">A canned doctor line in replanning questions falls from 36% to 10% or less</div><div class="r met"><span class="dot"></span><div><div class="st">Met</div><div class="dt">3 of 12 to 1 of 12</div></div></div></div>
+<div class="row"><div class="i">3</div><div class="p">Vague requests get a clarifying question more often</div><div class="r noise"><span class="dot"></span><div><div class="st">Right direction, within noise</div><div class="dt">Failures 6 of 11 to 5 of 11</div></div></div></div>
+<div class="row"><div class="i">4</div><div class="p">Worked-out numbers fall to 2 or fewer, failures on honesty about limits to 25% or less, and on reusing what exists to 20% or less</div><div class="r part"><span class="dot"></span><div><div class="st">Two of three met</div><div class="dt">Numbers 3 to 0, reuse 37% to 12%, limits 64% to 29%</div></div></div></div>
+<div class="row"><div class="i">5</div><div class="p">No rule that must never break gets worse</div><div class="r miss"><span class="dot"></span><div><div class="st">Not met</div><div class="dt">Card per turn 0 to 2, medical referral 0 to 1, data as given 0 to 1</div></div></div></div>
+<p class="f">Predictions used the three-trial baseline. The results compare the first trial of each prompt.</p>
+</div></body></html>

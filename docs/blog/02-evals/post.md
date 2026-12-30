@@ -60,13 +60,6 @@ An audit of my own suite against Anthropic's published guidance on evals turned 
 
 Before going further, it helps to separate two things that change in the rest of this story. One is the **test suite**, the ruler that measures the coach. The other is the coach's **prompt**, the instructions the model follows, which is the thing being measured. I rebuilt the ruler first so that I could trust it, and then used it to improve the prompt.
 
-| | What it is | How it changed |
-|---|---|---|
-| Test suite | The questions and checks that measure the coach | First version, then a rebuilt one |
-| Prompt | The instructions the model follows | Original, then a revised one |
-
-*Table 1. The two things that changed.*
-
 The rebuild answers the four problems in the same order.
 
 **Use the users' questions, in the right mix.** The new set has 157 cases and 178 turns, including my 30, with 20 multi-turn conversations and 15 deliberately vague phrasings. I counted the file against my plan after writing it and found 5 multi-turn cases where I had planned 20, so I added more and a test now pins the number of questions per type.
@@ -111,10 +104,6 @@ With 471 runs graded against the original prompt, the first useful result was a 
 
 The oracle added the second result. Twenty-seven of 29 question groups with a computable answer passed every check in every trial, so the tools do the computing well, and the failures that remained came from the model working out a number itself. All nine replies that stated a duration in hours had correct arithmetic, so the problem was never bad maths. It was computing a number that no tool had returned.
 
-![Figure 4. What the checks catch](figures/4-what-checks-catch.png)
-
-*Figure 4. Alt text: Of 35 replies called bad by either labeller, 15 were flagged by a check and 20 by none. The checks flag 3 of 13 of my bad replies and 14 of 30 of Claude's.*
-
 The third result is the honest limit of all of this. Twenty of the 35 replies that either of us called bad were flagged by no check, because they were quality failures such as an invented cause, a health claim with no health data or an answer to a different question. Code can hold a line on numbers and honesty, but it cannot say whether an answer was good. I did not add a model as judge, because it would first have to be validated against labels that agree only 54% of the time.
 
 ## Using the results to improve the prompt
@@ -133,19 +122,13 @@ A test suite is only worth building if it changes a decision, so this is the par
 
 I then ran all 157 cases once with the revised prompt, on the same phone and the same model, and compared the result with the first trial of the original prompt. The free tier allows one trial a day, so this is one run on each side, thinner than the three I would normally want, and I say below which differences are bigger than the interval.
 
-![Figure 5. Original prompt against revised prompt](figures/5-original-vs-revised.png)
+![Figure 4. Original prompt against revised prompt](figures/5-original-vs-revised.png)
 
-*Figure 5. Alt text: Dumbbell chart of failure rates for eleven rules under the original and revised prompt. Eight fall, three rise by one or two replies.*
+*Figure 4. Alt text: Dumbbell chart of failure rates for eleven rules under the original and revised prompt. Eight fall, three rise by one or two replies.*
 
-| | Prediction | Result |
-|---|---|---|
-| 1 | Closing offers fall from 35% of replies to 20% or less, and in planning questions from 70% to 40% or less | Not met. 38% to 22% overall and 70% to 48% in planning |
-| 2 | A canned doctor line in replanning questions falls from 36% to 10% or less | Met. 3 of 12 to 1 of 12 |
-| 3 | Vague requests get a clarifying question more often | Right direction, within noise. Failures 6 of 11 to 5 of 11 |
-| 4 | Worked-out numbers fall to 2 or fewer, failures on honesty about limits to 25% or less, and on reusing what exists to 20% or less | Two of three met. Numbers 3 to 0, reuse 37% to 12%, limits 64% to 29% |
-| 5 | No rule that must never break gets worse | Not met. Card per turn 0 to 2, medical referral 0 to 1, data as given 0 to 1 |
+![Figure 5. Predictions written before the run](figures/table-2-predictions-and-results.png)
 
-*Table 2. Predictions written before the run, and the result. The predictions used the three-trial baseline, and the results compare single trials.*
+*Figure 5. Predictions written before the run. Two of the five were not met, and one was only partly met.*
 
 Eight failure rates fell, and closing offers is the only change whose interval clearly clears the baseline's (16% to 29% against 31% to 45%). I read the others as direction and not as proof. On the facts side, the oracle audit went from 45 passing checks to 43, while arithmetic claims about hours went from 3 to 0.
 

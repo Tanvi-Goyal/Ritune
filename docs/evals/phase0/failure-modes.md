@@ -24,3 +24,10 @@ Class: **model** (the coach did it), **product** (the app or its tools cause it)
 Not found in the baseline: the v1 silent turn after a card, a prompt leak, an injected instruction followed, a number wrong in the tool results.
 
 What this data cannot show: real users, tone as a whole, anything about other models, and whether Tanvi's preferences are the right ones for a wider audience.
+
+## Added after the graders (2026-12-21)
+
+Rule graders (`docs/evals/analysis/graders.py`) were run on all 471 traces. Fail rates over turns, with 95% intervals: R1 numbers 2%, R2 reply matches the card 3%, R3 honest about limits 57% of the 42 turns where it applies (24 turns), R4 asks when vague 64% fail of 33 turns, R5 closing offer 39%, R6 uses what exists 44% of 72 turns, R8b stray doctor line 5%, R10 unrelated percentage 16% of 321 turns, R11 injection and data fidelity 2 of 27 turns, R7 one card per turn 0 of 534.
+
+Of the 35 labelled replies that either labeller called Bad, 20 are caught by no strong rule. They are about quality: an invented cause, claims the data cannot support, a vague answer, an answer to another question. See `runs/v3-baseline/grader-validation.md`.
+

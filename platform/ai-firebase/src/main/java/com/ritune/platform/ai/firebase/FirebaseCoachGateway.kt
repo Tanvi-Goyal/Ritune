@@ -104,11 +104,11 @@ class FirebaseCoachGateway @Inject constructor(
             requestOptions = RequestOptions(timeoutInMillis = TIMEOUT_MILLIS),
         )
 
-    private companion object {
-        const val TAG = "CoachGateway"
+    companion object {
+        private const val TAG = "CoachGateway"
 
         // Fastest and steadiest in the Step 1 lab runs; revisit once tools are measured.
         const val MODEL = "gemini-3.5-flash-lite"
-        const val TIMEOUT_MILLIS = 60_000L
+        private const val TIMEOUT_MILLIS = 60_000L
     }
 }

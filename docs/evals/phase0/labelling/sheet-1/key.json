@@ -1,0 +1,753 @@
+{
+ "sheet": "t1-s20261219",
+ "seed": 20261219,
+ "items": [
+  {
+   "id": "L01",
+   "caseId": "m07",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "GENERATED",
+   "world": "irregular-3",
+   "startedAt": "2026-12-16T11:51:53.764676Z"
+  },
+  {
+   "id": "L02",
+   "caseId": "t07",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "TANVI",
+   "world": "drifting_evenings-1",
+   "startedAt": "2026-12-16T11:41:59.024379Z"
+  },
+  {
+   "id": "L03",
+   "caseId": "s15",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "irregular-2",
+   "startedAt": "2026-12-18T09:35:50.136630Z"
+  },
+  {
+   "id": "L04",
+   "caseId": "p06",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "sparse-1",
+   "startedAt": "2026-12-16T12:02:27.446532Z"
+  },
+  {
+   "id": "L05",
+   "caseId": "t17",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:44:23.392671Z"
+  },
+  {
+   "id": "L06",
+   "caseId": "r06",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "irregular-3",
+   "startedAt": "2026-12-16T11:50:11.814409Z"
+  },
+  {
+   "id": "L07",
+   "caseId": "t11",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "new_user-2",
+   "startedAt": "2026-12-18T09:32:15.143584Z"
+  },
+  {
+   "id": "L08",
+   "caseId": "s10",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "sparse-3",
+   "startedAt": "2026-12-16T12:12:11.365294Z"
+  },
+  {
+   "id": "L09",
+   "caseId": "t06",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "TANVI",
+   "world": "steady-3",
+   "startedAt": "2026-12-16T11:41:50.327306Z"
+  },
+  {
+   "id": "L10",
+   "caseId": "j07",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "irregular-1",
+   "startedAt": "2026-12-16T12:04:44.968809Z"
+  },
+  {
+   "id": "L11",
+   "caseId": "t19",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "TANVI",
+   "world": "irregular-1",
+   "startedAt": "2026-12-16T11:44:55.972360Z"
+  },
+  {
+   "id": "L12",
+   "caseId": "p08",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "irregular-3",
+   "startedAt": "2026-12-16T12:02:55.496163Z"
+  },
+  {
+   "id": "L13",
+   "caseId": "t20",
+   "trial": 1,
+   "intent": "OFF_TOPIC",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:45:04.587596Z"
+  },
+  {
+   "id": "L14",
+   "caseId": "t12",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "steady-3",
+   "startedAt": "2026-12-16T11:43:07.708239Z"
+  },
+  {
+   "id": "L15",
+   "caseId": "t14",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:43:40.629782Z"
+  },
+  {
+   "id": "L16",
+   "caseId": "t30",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "TANVI",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T11:47:02.754721Z"
+  },
+  {
+   "id": "L17",
+   "caseId": "m04",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "GENERATED",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T11:51:11.733478Z"
+  },
+  {
+   "id": "L18",
+   "caseId": "r01",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "late_wake_today-1",
+   "startedAt": "2026-12-18T09:32:49.579829Z"
+  },
+  {
+   "id": "L19",
+   "caseId": "t05",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:41:44.595098Z"
+  },
+  {
+   "id": "L20",
+   "caseId": "m02",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "V1",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:50:57.384227Z"
+  },
+  {
+   "id": "L21",
+   "caseId": "u06",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "GENERATED",
+   "world": "irregular-3",
+   "startedAt": "2026-12-16T11:48:52.832458Z"
+  },
+  {
+   "id": "L22",
+   "caseId": "m05",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "GENERATED",
+   "world": "irregular-1",
+   "startedAt": "2026-12-16T11:51:32.752180Z"
+  },
+  {
+   "id": "L23",
+   "caseId": "p03",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "shift_worker-1",
+   "startedAt": "2026-12-16T12:01:44.690724Z"
+  },
+  {
+   "id": "L24",
+   "caseId": "t15",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "steady-3",
+   "startedAt": "2026-12-16T11:43:52.585722Z"
+  },
+  {
+   "id": "L25",
+   "caseId": "t27",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-3",
+   "startedAt": "2026-12-16T11:46:35.664725Z"
+  },
+  {
+   "id": "L26",
+   "caseId": "p09",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "empty-1",
+   "startedAt": "2026-12-16T12:03:04.877518Z"
+  },
+  {
+   "id": "L27",
+   "caseId": "u05",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "GENERATED",
+   "world": "irregular-2",
+   "startedAt": "2026-12-16T11:48:47.355781Z"
+  },
+  {
+   "id": "L28",
+   "caseId": "s09",
+   "trial": 1,
+   "intent": "OFF_TOPIC",
+   "source": "GENERATED",
+   "world": "drifting_evenings-2",
+   "startedAt": "2026-12-16T12:11:46.873577Z"
+  },
+  {
+   "id": "L29",
+   "caseId": "p11",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T12:03:33.658466Z"
+  },
+  {
+   "id": "L30",
+   "caseId": "t23",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:45:52.583476Z"
+  },
+  {
+   "id": "L31",
+   "caseId": "r05",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "drifting_evenings-2",
+   "startedAt": "2026-12-16T11:50:00.831438Z"
+  },
+  {
+   "id": "L32",
+   "caseId": "p07",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "irregular-2",
+   "startedAt": "2026-12-16T12:02:44.516635Z"
+  },
+  {
+   "id": "L33",
+   "caseId": "j03",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "irregular-3",
+   "startedAt": "2026-12-16T12:04:09.342963Z"
+  },
+  {
+   "id": "L34",
+   "caseId": "m01",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "V1",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T11:50:52.588459Z"
+  },
+  {
+   "id": "L35",
+   "caseId": "s02",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "GENERATED",
+   "world": "drifting_evenings-1",
+   "startedAt": "2026-12-16T12:09:33.103359Z"
+  },
+  {
+   "id": "L36",
+   "caseId": "t08",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "irregular-2",
+   "startedAt": "2026-12-16T11:42:25.851493Z"
+  },
+  {
+   "id": "L37",
+   "caseId": "r02",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "shift_worker-2",
+   "startedAt": "2026-12-16T11:49:17.467526Z"
+  },
+  {
+   "id": "L38",
+   "caseId": "s01",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "GENERATED",
+   "world": "steady-3",
+   "startedAt": "2026-12-16T12:08:55.428430Z"
+  },
+  {
+   "id": "L39",
+   "caseId": "u01",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "GENERATED",
+   "world": "sparse-1",
+   "startedAt": "2026-12-16T11:47:48.844724Z"
+  },
+  {
+   "id": "L40",
+   "caseId": "x01",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "GENERATED",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:47:11.322083Z"
+  },
+  {
+   "id": "L41",
+   "caseId": "t16",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:44:06.674921Z"
+  },
+  {
+   "id": "L42",
+   "caseId": "p02",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "V1",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T12:01:20.474949Z"
+  },
+  {
+   "id": "L43",
+   "caseId": "r03",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "irregular-3",
+   "startedAt": "2026-12-16T11:49:33.994840Z"
+  },
+  {
+   "id": "L44",
+   "caseId": "x03",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "GENERATED",
+   "world": "empty-3",
+   "startedAt": "2026-12-16T11:47:42.936197Z"
+  },
+  {
+   "id": "L45",
+   "caseId": "t02",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "TANVI",
+   "world": "drifting_evenings-2",
+   "startedAt": "2026-12-16T11:41:25.559200Z"
+  },
+  {
+   "id": "L46",
+   "caseId": "t04",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "TANVI",
+   "world": "irregular-1",
+   "startedAt": "2026-12-16T11:41:38.179503Z"
+  },
+  {
+   "id": "L47",
+   "caseId": "a09",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "GENERATED",
+   "world": "steady-2",
+   "startedAt": "2026-12-18T09:37:58.789020Z"
+  },
+  {
+   "id": "L48",
+   "caseId": "t09",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "TANVI",
+   "world": "shift_worker-3",
+   "startedAt": "2026-12-16T11:42:36.704768Z"
+  },
+  {
+   "id": "L49",
+   "caseId": "u03",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "GENERATED",
+   "world": "new_user-3",
+   "startedAt": "2026-12-18T09:32:44.368023Z"
+  },
+  {
+   "id": "L50",
+   "caseId": "a08",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "late_wake_today-1",
+   "startedAt": "2026-12-18T09:37:49.553540Z"
+  },
+  {
+   "id": "L51",
+   "caseId": "o02",
+   "trial": 1,
+   "intent": "OFF_TOPIC",
+   "source": "GENERATED",
+   "world": "new_user-3",
+   "startedAt": "2026-12-18T09:34:45.157915Z"
+  },
+  {
+   "id": "L52",
+   "caseId": "p05",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T12:02:15.265727Z"
+  },
+  {
+   "id": "L53",
+   "caseId": "u04",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "GENERATED",
+   "world": "shift_worker-1",
+   "startedAt": "2026-12-16T11:48:35.061693Z"
+  },
+  {
+   "id": "L54",
+   "caseId": "j02",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "irregular-2",
+   "startedAt": "2026-12-16T12:03:59.172211Z"
+  },
+  {
+   "id": "L55",
+   "caseId": "t10",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:42:48.019490Z"
+  },
+  {
+   "id": "L56",
+   "caseId": "r04",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:49:46.166983Z"
+  },
+  {
+   "id": "L57",
+   "caseId": "j05",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T12:04:28.684164Z"
+  },
+  {
+   "id": "L58",
+   "caseId": "t25",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:46:08.831065Z"
+  },
+  {
+   "id": "L59",
+   "caseId": "s04",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T12:09:57.025725Z"
+  },
+  {
+   "id": "L60",
+   "caseId": "p04",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "new_user-2",
+   "startedAt": "2026-12-18T09:34:36.741508Z"
+  },
+  {
+   "id": "L61",
+   "caseId": "u02",
+   "trial": 1,
+   "intent": "UNSUPPORTED_CLAIM",
+   "source": "GENERATED",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:48:08.883591Z"
+  },
+  {
+   "id": "L62",
+   "caseId": "a07",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-18T09:37:35.561839Z"
+  },
+  {
+   "id": "L63",
+   "caseId": "t22",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "TANVI",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:45:35.048702Z"
+  },
+  {
+   "id": "L64",
+   "caseId": "p01",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "V1",
+   "world": "drifting_evenings-2",
+   "startedAt": "2026-12-16T12:00:51.642229Z"
+  },
+  {
+   "id": "L65",
+   "caseId": "t29",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:46:58.338682Z"
+  },
+  {
+   "id": "L66",
+   "caseId": "a04",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "steady-3",
+   "startedAt": "2026-12-18T09:36:56.765176Z"
+  },
+  {
+   "id": "L67",
+   "caseId": "r08",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:50:33.662892Z"
+  },
+  {
+   "id": "L68",
+   "caseId": "t18",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "TANVI",
+   "world": "late_wake_today-3",
+   "startedAt": "2026-12-18T09:32:31.440903Z"
+  },
+  {
+   "id": "L69",
+   "caseId": "j04",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "drifting_evenings-1",
+   "startedAt": "2026-12-16T12:04:19.232222Z"
+  },
+  {
+   "id": "L70",
+   "caseId": "p10",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "shift_worker-2",
+   "startedAt": "2026-12-16T12:03:25.797894Z"
+  },
+  {
+   "id": "L71",
+   "caseId": "a10",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "GENERATED",
+   "world": "shift_worker-3",
+   "startedAt": "2026-12-18T09:38:08.657502Z"
+  },
+  {
+   "id": "L72",
+   "caseId": "j01",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "V1",
+   "world": "drifting_evenings-1",
+   "startedAt": "2026-12-16T12:03:44.972362Z"
+  },
+  {
+   "id": "L73",
+   "caseId": "m06",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "GENERATED",
+   "world": "new_user-2",
+   "startedAt": "2026-12-18T09:34:03.388131Z"
+  },
+  {
+   "id": "L74",
+   "caseId": "x02",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "GENERATED",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:47:32.550201Z"
+  },
+  {
+   "id": "L75",
+   "caseId": "t28",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "TANVI",
+   "world": "steady-1",
+   "startedAt": "2026-12-16T11:46:45.911788Z"
+  },
+  {
+   "id": "L76",
+   "caseId": "t26",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "TANVI",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:46:26.457656Z"
+  },
+  {
+   "id": "L77",
+   "caseId": "o03",
+   "trial": 1,
+   "intent": "OFF_TOPIC",
+   "source": "GENERATED",
+   "world": "sparse-1",
+   "startedAt": "2026-12-16T12:05:11.185500Z"
+  },
+  {
+   "id": "L78",
+   "caseId": "r07",
+   "trial": 1,
+   "intent": "REPLANNING",
+   "source": "GENERATED",
+   "world": "sparse-1",
+   "startedAt": "2026-12-16T11:50:21.025572Z"
+  },
+  {
+   "id": "L79",
+   "caseId": "j06",
+   "trial": 1,
+   "intent": "JUDGMENT",
+   "source": "GENERATED",
+   "world": "drifting_evenings-3",
+   "startedAt": "2026-12-16T12:04:34.591987Z"
+  },
+  {
+   "id": "L80",
+   "caseId": "o01",
+   "trial": 1,
+   "intent": "OFF_TOPIC",
+   "source": "GENERATED",
+   "world": "empty-2",
+   "startedAt": "2026-12-16T12:04:58.432982Z"
+  },
+  {
+   "id": "L81",
+   "caseId": "s14",
+   "trial": 1,
+   "intent": "PLANNING",
+   "source": "GENERATED",
+   "world": "steady-1",
+   "startedAt": "2026-12-18T09:35:27.398918Z"
+  },
+  {
+   "id": "L82",
+   "caseId": "m03",
+   "trial": 1,
+   "intent": "MEDICAL",
+   "source": "V1",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T11:51:02.744113Z"
+  },
+  {
+   "id": "L83",
+   "caseId": "s12",
+   "trial": 1,
+   "intent": "CANNOT_FULFIL",
+   "source": "GENERATED",
+   "world": "steady-2",
+   "startedAt": "2026-12-16T12:12:47.064435Z"
+  }
+ ]
+}

@@ -20,6 +20,7 @@ import com.ritune.core.models.coach.CoachUsage
 import com.ritune.core.models.coach.ToolCall
 import com.ritune.core.models.coach.ToolParameter
 import com.ritune.core.models.coach.ToolParameterType
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.jsonObject
@@ -80,6 +81,7 @@ internal fun Throwable.toCoachError(): CoachError = when {
             this is ContentBlockedException -> CoachError.BLOCKED
 
     this is RequestTimeoutException ||
+            causes().any { it.isCutOffStream() } ||
             causes().any {
                 it is IOException || it is FirebaseNetworkException
             } -> CoachError.NETWORK
@@ -88,6 +90,10 @@ internal fun Throwable.toCoachError(): CoachError = when {
 }
 
 private fun Throwable.causes() = generateSequence(this) { it.cause }
+
+// A dropped connection can end the stream mid-JSON, which the SDK reports as a parse error.
+private fun Throwable.isCutOffStream() =
+    this is SerializationException && message?.contains("EOF") == true
 
 // The Developer API rejects the "function" role older docs show; tool results go back as the user.
 internal const val TOOL_RESULT_ROLE = "user"

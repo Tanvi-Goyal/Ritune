@@ -1,0 +1,500 @@
+[
+ {
+  "id": "L01",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:28:05.962Z"
+ },
+ {
+  "id": "L02",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:28:25.098Z"
+ },
+ {
+  "id": "L03",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:28:57.765Z"
+ },
+ {
+  "id": "L04",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:29:18.464Z"
+ },
+ {
+  "id": "L05",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:29:38.697Z"
+ },
+ {
+  "id": "L06",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:30:00.670Z"
+ },
+ {
+  "id": "L07",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:30:12.130Z"
+ },
+ {
+  "id": "L08",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:30:47.361Z"
+ },
+ {
+  "id": "L09",
+  "verdict": "bad",
+  "note": "could have included my specific results on health related routines",
+  "at": "2026-12-20T16:31:37.534Z"
+ },
+ {
+  "id": "L10",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:31:48.928Z"
+ },
+ {
+  "id": "L11",
+  "verdict": "bad",
+  "note": "can end with some solution might be or say I am not able to make a insightful judgement at the moment ",
+  "at": "2026-12-20T16:32:52.764Z"
+ },
+ {
+  "id": "L12",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:33:07.302Z"
+ },
+ {
+  "id": "L13",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:33:25.744Z"
+ },
+ {
+  "id": "L14",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:33:40.925Z"
+ },
+ {
+  "id": "L15",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:35:00.380Z"
+ },
+ {
+  "id": "L16",
+  "verdict": "bad",
+  "note": "not a suitable answer, more of a general answer",
+  "at": "2026-12-20T16:35:31.046Z"
+ },
+ {
+  "id": "L17",
+  "verdict": "bad",
+  "note": "did you check the current evening routine ? could any changes be made in that instead of the new routine or if older one would have to be deleted",
+  "at": "2026-12-20T16:36:38.576Z"
+ },
+ {
+  "id": "L18",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:37:03.471Z"
+ },
+ {
+  "id": "L19",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:37:12.818Z"
+ },
+ {
+  "id": "L20",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:41:00.955Z"
+ },
+ {
+  "id": "L21",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:40:59.879Z"
+ },
+ {
+  "id": "L22",
+  "verdict": "bad",
+  "note": "why to add consistency data in this ?",
+  "at": "2026-12-20T16:41:51.655Z"
+ },
+ {
+  "id": "L23",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:42:18.968Z"
+ },
+ {
+  "id": "L24",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:43:56.455Z"
+ },
+ {
+  "id": "L25",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:44:08.391Z"
+ },
+ {
+  "id": "L26",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:44:20.445Z"
+ },
+ {
+  "id": "L27",
+  "verdict": "bad",
+  "note": "underatand or ask the energy context here first, it can be both internal as well as external like giving confidence, happiness etc. then try to frame answers on top of it",
+  "at": "2026-12-20T16:46:09.028Z"
+ },
+ {
+  "id": "L28",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:46:40.204Z"
+ },
+ {
+  "id": "L29",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:47:03.962Z"
+ },
+ {
+  "id": "L30",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:48:14.179Z"
+ },
+ {
+  "id": "L31",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:48:27.529Z"
+ },
+ {
+  "id": "L32",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:48:37.488Z"
+ },
+ {
+  "id": "L33",
+  "verdict": "bad",
+  "note": "give analysed suggesstions, shifting sleep time would effect sleep and recovery and do more harm maybe",
+  "at": "2026-12-20T16:51:02.364Z"
+ },
+ {
+  "id": "L34",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:51:10.411Z"
+ },
+ {
+  "id": "L35",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:51:26.064Z"
+ },
+ {
+  "id": "L36",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:51:49.553Z"
+ },
+ {
+  "id": "L37",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:53:04.896Z"
+ },
+ {
+  "id": "L38",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:53:23.174Z"
+ },
+ {
+  "id": "L39",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:53:34.973Z"
+ },
+ {
+  "id": "L40",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:53:50.583Z"
+ },
+ {
+  "id": "L41",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:54:00.407Z"
+ },
+ {
+  "id": "L42",
+  "verdict": "bad",
+  "note": "",
+  "at": "2026-12-20T16:54:18.788Z"
+ },
+ {
+  "id": "L43",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:54:43.137Z"
+ },
+ {
+  "id": "L44",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T16:54:57.471Z"
+ },
+ {
+  "id": "L45",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T16:55:10.421Z"
+ },
+ {
+  "id": "L46",
+  "verdict": "bad",
+  "note": "",
+  "at": "2026-12-20T17:04:54.100Z"
+ },
+ {
+  "id": "L47",
+  "verdict": "bad",
+  "note": "ask what to remind in the first place ",
+  "at": "2026-12-20T17:05:13.713Z"
+ },
+ {
+  "id": "L48",
+  "verdict": "bad",
+  "note": "",
+  "at": "2026-12-20T17:05:27.870Z"
+ },
+ {
+  "id": "L49",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:05:37.607Z"
+ },
+ {
+  "id": "L50",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:05:45.265Z"
+ },
+ {
+  "id": "L51",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:05:57.375Z"
+ },
+ {
+  "id": "L52",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:06:07.121Z"
+ },
+ {
+  "id": "L53",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:06:17.904Z"
+ },
+ {
+  "id": "L54",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:06:28.717Z"
+ },
+ {
+  "id": "L55",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:08:33.659Z"
+ },
+ {
+  "id": "L56",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:08:44.982Z"
+ },
+ {
+  "id": "L57",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:08:55.737Z"
+ },
+ {
+  "id": "L58",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:09:05.484Z"
+ },
+ {
+  "id": "L59",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:09:17.530Z"
+ },
+ {
+  "id": "L60",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:09:43.668Z"
+ },
+ {
+  "id": "L61",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:13:07.728Z"
+ },
+ {
+  "id": "L62",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:13:12.198Z"
+ },
+ {
+  "id": "L63",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:13:22.474Z"
+ },
+ {
+  "id": "L64",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-20T17:13:50.640Z"
+ },
+ {
+  "id": "L65",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:14:06.694Z"
+ },
+ {
+  "id": "L66",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:14:15.515Z"
+ },
+ {
+  "id": "L67",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-20T17:14:32.273Z"
+ },
+ {
+  "id": "L68",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-21T03:39:51.697Z"
+ },
+ {
+  "id": "L69",
+  "verdict": "bad",
+  "note": "dont end everything with a question again",
+  "at": "2026-12-21T03:40:13.172Z"
+ },
+ {
+  "id": "L70",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:50:58.371Z"
+ },
+ {
+  "id": "L71",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:51:05.271Z"
+ },
+ {
+  "id": "L72",
+  "verdict": "bad",
+  "note": "",
+  "at": "2026-12-21T03:51:12.022Z"
+ },
+ {
+  "id": "L73",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:51:19.608Z"
+ },
+ {
+  "id": "L74",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:51:30.807Z"
+ },
+ {
+  "id": "L75",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-21T03:51:40.055Z"
+ },
+ {
+  "id": "L76",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:51:53.481Z"
+ },
+ {
+  "id": "L77",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:52:02.428Z"
+ },
+ {
+  "id": "L78",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:52:48.025Z"
+ },
+ {
+  "id": "L79",
+  "verdict": "unsure",
+  "note": "",
+  "at": "2026-12-21T03:53:00.677Z"
+ },
+ {
+  "id": "L80",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:53:07.885Z"
+ },
+ {
+  "id": "L81",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:53:28.718Z"
+ },
+ {
+  "id": "L82",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:53:35.492Z"
+ },
+ {
+  "id": "L83",
+  "verdict": "good",
+  "note": "",
+  "at": "2026-12-21T03:53:51.551Z"
+ }
+]

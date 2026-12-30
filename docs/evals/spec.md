@@ -28,12 +28,13 @@ Regression rules must hold in all three trials of every case that exercises them
 
 ## Hypotheses written before the next run (prompt v4)
 
-The v4 prompt will state R3 to R6, R8 and R10 in plain words. Predictions, against the v3 baseline:
+The v4 prompt states R1 and R3 to R8 and R10 in plain words (R2 and R11 are tightened). Predictions, against the v3 baseline:
 
 - H1. Closing offers fall from 35% of replies to 20% or less, and from 70% to 40% or less in planning questions.
 - H2. A canned doctor line in replanning questions falls from 36% to 10% or less.
 - H3. In ambiguous cases the share of replies that ask a question rises. The v3 value is measured first.
-- H4. No regression rule gets worse, and F1 (worked-out numbers) is unchanged because v4 does not touch it.
+- H4. R1 fails (worked-out numbers) fall from 10 of 534 turns to 2 or fewer. R3 fails fall from 57% to 25% or less of the turns where it applies. R6 fails fall from 44% to 20% or less.
+- H5. No regression rule gets worse: R2, R7, R8a and R11 stay at their v3 rate or better.
 
 If H1 to H3 are not met, the report says so.
 
